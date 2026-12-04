@@ -18,3 +18,7 @@ talks/
     slides / HTML / PDF
     demo/                 # optional
 ```
+
+## License
+
+MIT. See `LICENSE`.
